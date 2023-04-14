@@ -1,5 +1,6 @@
 # Overview
 [XSON Introduction](XSON-Introduction)
+
 [Base Specification](XSON-Base-Specification)
 
 # Creating an XSON Library
@@ -7,4 +8,5 @@
 
 # Creating an extension
 [XSON Extension Document Template](XSON-Extension-Document-Template)
+
 [XSON Extension Set Document Template](XSON-Extension-Set-Document-Template)
