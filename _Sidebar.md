@@ -4,12 +4,12 @@
 [Base Specification](XSON-Base-Specification)
 
 
-# Contributing
+# Contribute
 
-## Creating an XSON Library
+### Creating an XSON Library
 [XSON Standard Compliance](XSON-Standard-Compliance)
 
-## Creating an extension
+### Creating an extension
 [XSON Extension Document Template](XSON-Extension-Document-Template)
 
 [XSON Extension Set Document Template](XSON-Extension-Set-Document-Template)
