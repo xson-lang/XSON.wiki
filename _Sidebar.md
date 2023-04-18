@@ -16,12 +16,25 @@
 <a href="">Java</a>-->
 </details>
 
-
-<details><summary><h1>Extension Sets</h1></summary>
+<details><summary><h1>Extensions</h1></summary>
 <!--
 <a href="">XLE-1: </a>
 <a href="">XLE-2: </a>
 <a href="">XLE-3: </a>
+-->
+</details>
+
+
+<details><summary><h1>Extension Sets</h1></summary>
+<!--
+<a href="">qol</a><br>
+<a href="">qol-1.1</a>
+
+<a href="">json</a>
+
+<a href="">yaml</a>
+
+<a href="">toml</a>
 -->
 </details>
 
