@@ -41,11 +41,11 @@
 [//]: # (<a href="">qol</a><br>)
 [//]: # (<a href="">qol-1.1</a>)
 
-[ini](Extension-Set-`ini`.md)
+[ini](Extension-Set-`ini`)
 
-[json](Extension-Set-`json`.md)
+[json](Extension-Set-`json`)
 
-[toml](Extension-Set-`toml`.md)
+[toml](Extension-Set-`toml`)
 
 
 
